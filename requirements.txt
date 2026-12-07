@@ -1,0 +1,19 @@
+# Core data & SQL analysis
+pandas
+duckdb
+pyarrow
+
+# Machine learning
+scikit-learn
+joblib
+
+# Visualization
+matplotlib
+seaborn
+
+# Environment & notebooks
+python-dotenv
+requests
+jupyter
+ipykernel
+

@@ -1,0 +1,21 @@
+# Data files (never commit raw or processed datasets)
+data/
+
+# Environment variables and secrets
+.env
+
+# Virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
